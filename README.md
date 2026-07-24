@@ -56,7 +56,7 @@ Real run, 50 videos:
 - Median views: 3,729,683
 - Median length: 9.2 minutes
 - **Unique channels in the top 50: 35**
-- Top title words: money, finance, financial, personal
+- Top title words: money, finance, financial, personal (plus `shorts` and `personalfinance`, which are tag fragments — see Limitations)
 
 The channel count is the most useful single number the tool produces, and it is printed in the console summary rather than charted. 35 distinct channels holding the top 50 means the niche is fragmented and a new entrant has room. A niche where 8 channels hold the top 50 is a closed shop, and no amount of production quality changes that.
 
